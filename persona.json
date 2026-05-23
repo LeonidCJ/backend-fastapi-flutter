@@ -1,0 +1,23 @@
+[
+  {
+    "codigo": 1,
+    "nombre": "Pedro",
+    "apellido": "López",
+    "sexo": "Masculino",
+    "estado_civil": "Soltero"
+  },
+  {
+    "codigo": 2,
+    "nombre": "María",
+    "apellido": "Cruz",
+    "sexo": "Femenino",
+    "estado_civil": "Casado"
+  },
+  {
+    "codigo": 3,
+    "nombre": "Carlos",
+    "apellido": "Gómez",
+    "sexo": "Masculino",
+    "estado_civil": "Viudo"
+  }
+]
